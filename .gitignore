@@ -1,0 +1,10 @@
+# Vitrine somente leitura - bloquear binários e código-fonte
+*.jar
+*.class
+*.java
+*.zip
+target/
+build/
+.DS_Store
+_tools/
+_demo_jars/
