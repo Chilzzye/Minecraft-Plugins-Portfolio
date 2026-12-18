@@ -1,60 +1,42 @@
-# Suíte de Plugins Autorais — Rede AzureMC
+# Plugins da Rede AzureMC
 
-> **Aviso:** Repositório de **vitrine somente visualização**. Todos os plugins abaixo são de autoria própria da equipe **AzureMC** (código proprietário — sem binários ou código-fonte disponíveis para download).
+Lista dos plugins próprios que desenvolvemos para o servidor (**Purpur 1.21.11 / Java 21**, com suporte para **Java + Bedrock**).
 
-**Stack:** Purpur `1.21.11` · Java `21` · Suporte crossplay **Java + Bedrock** (`Floodgate` / `ViaVersion`).
-
----
-
-## Economia & Comércio (6)
-
-| Plugin | Descrição |
-| :--- | :--- |
-| **AzureCentral** | Loja central do servidor com auditoria SQLite, painel staff (`/loja painel`), termômetro econômico, detecção de farm quebrada e suporte a preço dinâmico. |
-| **AzureEconomia** | Sistema de economia principal integrado ao Vault, com saldo, transações atômicas e suporte a multi-moedas. |
-| **AzureEncomendas** | Mercado de ordens de compra (`/encomenda`) com *escrow* imediato, entregas parciais com cálculo exato em centavos e armazém virtual seguro. |
-| **AzureEmprestimos** | Sistema de crédito entre jogadores (`/emprestar`) com contrato duplo, garantia opcional, débito automático no vencimento e penhora por calote. |
-| **AzureLeilaoApreensao** | Leilão de itens apreendidos pela staff (`/leilaoapreensao`) com prévia somente-leitura de lotes, anti-sniping, multi-pedestais 3D e aviso de lance superado. |
-| **AzureLeilao** | Casa de leilões tradicional entre jogadores com lances, expiração e retirada segura. |
+> Esse repositório é só para mostrar os sistemas do servidor — o código e os `.jar` não ficam disponíveis para download.
 
 ---
 
-## Segurança, Moderação & Justiça (8)
+## Economia e Comércio
 
-| Plugin | Descrição |
-| :--- | :--- |
-| **AzureGuard** | Moderação completa da rede com punições, integração ao DiscordSRV e bloqueio/devolução de *trusts* em claims (`GriefPrevention3D`) via `/claimlocks`. |
-| **JailAzure** | Sistema de prisão/cadeia sincronizado com punições do `AzureGuard` e gestão de sacolas/itens apreendidos. |
-| **AzureJustica** | Núcleo de justiça da rede integrando reputação, confiança, procurados e tribunal. |
-| **AzureConfianca** | Sistema de índice de confiança entre jogadores integrado a clãs, liga e reputação. |
-| **AzureReputacao** | Sistema de Honra e reputação do jogador com histórico, penalidades e bônus usados em leilões e empréstimos. |
-| **AzureProcurados** | Sistema de recompensas e lista de jogadores procurados no servidor. |
-| **AzureTribunal** | Sistema de julgamentos e denúncias da comunidade. |
-| **StaffVanish** | Modo invisível para a equipe de moderação com proteção de interação e visibilidade controlada. |
+- **AzureCentral** — Loja principal do servidor. Tem auditoria em SQLite, painel da staff (`/loja painel`) para acompanhar o que entra e sai de coins e alerta quando alguma farm passa do ponto.
+- **AzureEconomia** — Plugin base de dinheiro ligado no Vault, cuidando de saldo, pagamentos e multi-moedas.
+- **AzureEncomendas** — Sistema de pedidos de compra (`/encomenda`). O jogador deixa o dinheiro preso na ordem e quem entregar os itens recebe proporcional, até em entregas parciais.
+- **AzureEmprestimos** — Empréstimos entre jogadores (`/emprestar`) com contrato, garantia em item, cobrança automática no vencimento e penhora nas vendas se o cara der calote.
+- **AzureLeilaoApreensao** — Leilão de itens apreendidos pela staff (`/leilaoapreensao`), com prévia do lote antes do lance, anti-sniping, pedestais 3D e aviso se cobrirem seu lance.
+- **AzureLeilao** — Leilão normal entre jogadores para vender itens por tempo limitado.
 
----
+## Segurança, Moderação e Justiça
 
-## Gameplay, Clãs, Eventos & Engajamento (8)
+- **AzureGuard** — Plugin de punições da rede integrado ao DiscordSRV. Também trava os *trusts* de terrenos (`GriefPrevention3D`) quando alguém é punido e libera pelo `/claimlocks`.
+- **JailAzure** — Sistema de cadeia ligado ao `AzureGuard`, com controle de tempo preso e sacola de itens apreendidos.
+- **AzureJustica** — Junta os dados de confiança, reputação, procurados e tribunal num lugar só.
+- **AzureConfianca** — Mostra o nível de confiança de cada jogador com base no histórico dele com clãs, liga e reputação.
+- **AzureReputacao** — Sistema de Honra e reputação usado para liberar ou bloquear acesso a leilões, empréstimos e trocas.
+- **AzureProcurados** — Lista de jogadores procurados com recompensa para quem pegar.
+- **AzureTribunal** — Sistema de denúncias e julgamentos dentro do servidor.
+- **StaffVanish** — Vanish da staff com proteção contra interações sem querer e controle de quem pode ver quem.
 
-| Plugin | Descrição |
-| :--- | :--- |
-| **AzureClans** | Sistema completo de clãs com guerras, alianças, banco/cofre com extrato (`/clan extrato`), mural, upgrades e compatibilidade SimpleClans. |
-| **AzureEventos** | Motor de eventos automáticos e manuais da rede com arena, placar e recompensas. |
-| **AzureTorneios** | Torneios competitivos periódicos por objetivos (mineração, abates, pesca, etc.) com ranking e premiação. |
-| **AzureLiga** | Sistema de ligas e ranqueamento sazonal integrado a clãs e eventos. |
-| **AzureMetaDiaria** | Meta coletiva diária do servidor (`/meta`) com BossBar, display 3D, bônus global de mineração 2x e entrega offline de recompensas. |
-| **AzureEnquetes** | Enquetes in-game (`/votar` e `/enqueteadmin`) com trava por UUID + IP, histórico SQLite e recompensas. |
-| **AzureMissoes** | Sistema de missões diárias e progressivas com recompensas em economia e reputação. |
-| **AzurePass** | Passe de temporada com trilhas de recompensas e progressão por atividades. |
+## Gameplay, Clãs e Eventos
 
----
+- **AzureClans** — Sistema de clãs com guerras, alianças, cofre com `/clan extrato`, mural, upgrades e compatibilidade com SimpleClans.
+- **AzureEventos** — Eventos automáticos e manuais da rede com arena, placar e premiação.
+- **AzureTorneios** — Torneios por objetivo (mineração, pesca, abates etc.) com ranking por ciclo.
+- **AzureLiga** — Sistema de ligas e pontuação por temporada ligado aos clãs e eventos.
+- **AzureMetaDiaria** — Meta coletiva diária (`/meta`) com BossBar, display 3D, bônus de 2x na mineração quando bate 100% e entrega mesmo offline.
+- **AzureEnquetes** — Votações no servidor (`/votar` e `/enqueteadmin`) com trava por UUID e IP.
+- **AzureMissoes** — Missões diárias e de progressão que dão coins e reputação.
+- **AzurePass** — Passe de temporada com recompensas por nível.
 
-## VIP & Benefícios (1)
+## VIP
 
-| Plugin | Descrição |
-| :--- | :--- |
-| **AzureVIP** | Gestão de planos VIP, ativações agendadas (horário de Brasília), fila cadenciada e integração com LuckPerms. |
-
----
-
-*© AzureMC Network — Todos os direitos reservados.*
+- **AzureVIP** — Controle de VIPs, ativações agendadas no horário de Brasília e sincronização com o LuckPerms.
